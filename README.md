@@ -21,7 +21,7 @@ You can alternatively serve the folder locally using `python -m http.server` and
 
 ## Verification
 
-Checked in Chromium with mocked GitHub responses: profile rendering with HTML-like text, rejection of untrusted image/link URLs, distinct 404/rate-limit/server/network messages, duplicate detection, and removal from the saved list. No automated test suite is included.
+Checked in Chromium with mocked GitHub responses: profile rendering with HTML-like text, rejection of untrusted image/link URLs, distinct 404/rate-limit/server/network messages, duplicate detection, removal from the saved list, and suppression of repeated Enter submissions while a request is pending. No automated test suite is included.
 
 ## Files
 

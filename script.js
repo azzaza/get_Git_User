@@ -122,6 +122,8 @@ const requestError = response => {
 }
 
 const search = async () => {
+    if (searchButton.disabled) return
+
     const login = input.value.trim()
     if (!login) {
         hideDialogs()
@@ -159,7 +161,7 @@ const search = async () => {
         users.push(addUser(result))
         saveUsers()
         renderUsers()
-        input.value = ''
+        if (input.value.trim() === login) input.value = ''
         window.scroll(0, list.scrollHeight)
     } catch (error) {
         showError(error instanceof TypeError
